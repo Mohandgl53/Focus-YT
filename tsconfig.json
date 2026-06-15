@@ -7,7 +7,10 @@
     "moduleResolution": "bundler",
     "strict": true,
     "types": ["node", "chrome"],
-    "skipLibCheck": true
+    "skipLibCheck": true,
+
+    "noEmit": true
   },
+
   "include": ["src/**/*"]
 }
